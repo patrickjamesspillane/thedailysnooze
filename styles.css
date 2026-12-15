@@ -36,6 +36,18 @@ h1 {
   text-shadow:0 0 12px #568F9980;
 }
 
+.newspaper-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto repeat(3, 1fr);
+  grid-template-areas:
+  "title title title"
+  "feature feature cover"
+  "secondary secondary cover"
+  "small1 small2 small3";
+gap: 20px;
+}
+
 article {
   background: linear-gradient(135deg, color-mix(in oklab, var(--gradient), transparent 80%));
   color: var(--text);
@@ -60,18 +72,6 @@ article {
   height: auto;
   filter: drop-shadow(0 0 12px #568F9980);
   animation: owl-spin 30s ease-in-out infinite;
-}
-
-.newspaper-layout {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: auto repeat(3, 1fr);
-  grid-template-areas:
-  "title title title"
-  "feature feature cover"
-  "secondary secondary cover"
-  "small1 small2 small3";
-gap: 20px;
 }
 
 .title {
